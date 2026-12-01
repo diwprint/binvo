@@ -1,0 +1,86 @@
+name: Bug report / Hlásenie chyby
+description: Report a reproducible problem in the Binvo beta.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English and Slovak reports are welcome. Public issues are visible to everyone.
+        Never include credentials, tokens, licence keys, internal URLs or private company data.
+        Send sensitive or security reports through TestFlight → Binvo → Send Beta Feedback.
+  - type: input
+    id: app-version
+    attributes:
+      label: Binvo version and build
+      description: Copy the version and build shown in TestFlight.
+      placeholder: "0.x.x (build number)"
+    validations:
+      required: true
+  - type: input
+    id: device-os
+    attributes:
+      label: Device and iOS/iPadOS version
+      placeholder: "iPhone/iPad model, exact OS version"
+    validations:
+      required: true
+  - type: input
+    id: glpi-version
+    attributes:
+      label: GLPI version
+      description: Exact version if known; otherwise enter unknown. Do not paste the server address.
+    validations:
+      required: true
+  - type: dropdown
+    id: feature
+    attributes:
+      label: Affected area
+      options:
+        - Connection and sign-in
+        - Assets and scanning
+        - Software and licences
+        - Tickets
+        - Notifications
+        - Optional application access
+        - iPad layout and accessibility
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use synthetic names. Include profile permissions or entity switching if relevant, without identifying your organisation.
+      placeholder: |
+        1. Open …
+        2. Tap …
+        3. Observe …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: Include any redacted error message and whether it happens every time.
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Optional screenshots and context
+      description: Redact personal data, server addresses, ticket content and secrets before attaching anything. Mention network conditions if relevant.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for the same problem.
+          required: true
+        - label: I removed credentials, internal URLs, personal information and confidential data from this report and its attachments.
+          required: true
