@@ -15,7 +15,7 @@ The community beta is limited to **50 testers**.
 
 **[Join the Binvo beta on TestFlight](https://testflight.apple.com/join/4TQ1R4Dr)**
 
-**Status: Apple is processing build 0.2.0 (7).** The new build includes an offline demo that works without a GLPI server or account. The invitation link is configured for up to **50 testers**, but installation is not available until Apple processes and approves an external build. The first beta review submission is being prepared.
+**Status: build 0.2.0 (7) is Waiting for Review.** Apple has finished processing the build, and it has been submitted for external TestFlight beta review. It includes an offline demo that works without a GLPI server or account. The invitation link is configured for up to **50 testers**, but installation is not available until Apple approves the external build.
 
 ## Requirements
 
