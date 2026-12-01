@@ -15,7 +15,7 @@ The community beta is limited to **50 testers**.
 
 **[Join the Binvo beta on TestFlight](https://testflight.apple.com/join/4TQ1R4Dr)**
 
-**Status: awaiting Apple processing and external beta review.** The invitation link has been created, but there is no approved external build available for installation yet. Build **0.2.0 (6)** is processing in App Store Connect. Installation will become available after processing and Apple's beta review are complete.
+**Status: preparing the first external beta review.** Apple has finished processing build **0.2.0 (6)**. The invitation link is configured for up to **50 testers**, but installation is not available until Apple approves an external build. The first beta review submission is being prepared.
 
 ## Requirements
 
