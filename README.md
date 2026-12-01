@@ -15,21 +15,23 @@ The community beta is limited to **50 testers**.
 
 **[Join the Binvo beta on TestFlight](https://testflight.apple.com/join/4TQ1R4Dr)**
 
-**Status: preparing the first external beta review.** Apple has finished processing build **0.2.0 (6)**. The invitation link is configured for up to **50 testers**, but installation is not available until Apple approves an external build. The first beta review submission is being prepared.
+**Status: Apple is processing build 0.2.0 (7).** The new build includes an offline demo that works without a GLPI server or account. The invitation link is configured for up to **50 testers**, but installation is not available until Apple processes and approves an external build. The first beta review submission is being prepared.
 
 ## Requirements
 
 - An iPhone or iPad running iOS/iPadOS 17 or later, with Apple's TestFlight app installed.
-- Access authorised by your administrator to a GLPI server with the legacy REST API (`apirest.php`) enabled and a trusted HTTPS certificate.
-- Your own GLPI credentials and appropriate profile/entity permissions. Joining TestFlight does not create a GLPI account.
+- For your own data: access authorised by your administrator to a GLPI server with the legacy REST API (`apirest.php`) enabled and a trusted HTTPS certificate.
+- For your own data: your own GLPI credentials and appropriate profile/entity permissions. Joining TestFlight does not create a GLPI account.
 - A GitHub account to open or comment on issues. You can also send feedback through TestFlight.
+
+**No GLPI server is needed to explore offline demo mode.** On the connection screen choose **Try offline demo** (Slovak: **Vyskúšať demo bez servera**). Sample changes stay in memory and are discarded when you exit.
 
 Compatibility with every GLPI version and configuration has not been verified. Include your exact GLPI version in reports. Optional application-access features require additional server integration. Remote push is currently limited to the developer's configured GLPI installation and is hidden when connected to your own server. In-app notifications can still track changes while Binvo is open.
 
 ## Getting started
 
 1. Install Apple's TestFlight app, open the invitation above, and accept it once an approved external build becomes available.
-2. Install Binvo and connect to a GLPI server you are authorised to use. Ask your GLPI administrator for the API URL and authentication setup; do not post credentials here.
+2. Install Binvo and choose **Try offline demo** to explore synthetic data without signing in. Alternatively, connect to a GLPI server you are authorised to use. Ask your GLPI administrator for the API URL and authentication setup; do not post credentials here.
 3. Start with reading and searching. Test write operations on dedicated test records with your administrator's approval: actions may change data on the connected server.
 4. Search existing GitHub Issues before reporting a problem. Open one issue per problem using the bug report form. English and Slovak reports are welcome.
 
@@ -44,7 +46,7 @@ Compatibility with every GLPI version and configuration has not been verified. I
 
 ## Useful reports
 
-Include the Binvo version and build from TestFlight, device model, iOS/iPadOS version, GLPI version, reproduction steps and expected/actual behaviour. Include the relevant permissions without sharing personal or internal profile names. Screenshots are optional and must be redacted.
+Include the Binvo version and build from TestFlight, device model, iOS/iPadOS version, GLPI version (or **offline demo**), reproduction steps and expected/actual behaviour. Include the relevant permissions without sharing personal or internal profile names. Screenshots are optional and must be redacted.
 
 Public issues are visible to everyone. Never upload passwords, API/session tokens, licence keys, internal server addresses, personal information or unredacted business data. For sensitive problems and crash feedback, use **TestFlight → Binvo → Send Beta Feedback**. See [SECURITY.md](SECURITY.md).
 
