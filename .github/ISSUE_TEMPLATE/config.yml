@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Sensitive or security report
+    url: https://github.com/diwprint/binvo/blob/main/SECURITY.md
+    about: Use TestFlight feedback for sensitive reports. Do not publish credentials or security details in an issue.
