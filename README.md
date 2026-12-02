@@ -15,7 +15,7 @@ The community beta is limited to **50 testers**.
 
 **[Join the Binvo beta on TestFlight](https://testflight.apple.com/join/4TQ1R4Dr)**
 
-**Status: build 0.2.0 (7) is Waiting for Review.** Apple has finished processing the build, and it has been submitted for external TestFlight beta review. It includes an offline demo that works without a GLPI server or account. The invitation link is configured for up to **50 testers**, but installation is not available until Apple approves the external build.
+**Status: the external beta is open — build 0.2.0 (7) is approved.** The TestFlight invitation is available for up to **50 testers**. Install Binvo through the link above and explore the offline demo without a GLPI server or account, or connect to your own authorised GLPI installation.
 
 ## Requirements
 
@@ -30,7 +30,7 @@ Compatibility with every GLPI version and configuration has not been verified. I
 
 ## Getting started
 
-1. Install Apple's TestFlight app, open the invitation above, and accept it once an approved external build becomes available.
+1. Install Apple's TestFlight app, open the invitation above on that device, and accept it.
 2. Install Binvo and choose **Try offline demo** to explore synthetic data without signing in. Alternatively, connect to a GLPI server you are authorised to use. Ask your GLPI administrator for the API URL and authentication setup; do not post credentials here.
 3. Start with reading and searching. Test write operations on dedicated test records with your administrator's approval: actions may change data on the connected server.
 4. Search existing GitHub Issues before reporting a problem. Open one issue per problem using the bug report form. English and Slovak reports are welcome.
